@@ -153,12 +153,10 @@ export default function About() {
                 enterprise initiatives across banking, insurance, government,
                 energy and aviation. At ServiceOntario, I helped shape the
                 modernization of dealership vehicle registration services. At
-                TD, I proposed opportunities to simplify insurance claims and
-                billing experiences. At Manulife, I worked on enterprise
-                solutions supporting benefits administration. Across these
-                initiatives, I&apos;ve connected business needs, customer
-                experiences and technical capabilities throughout the product
-                development lifecycle.
+                Manulife, I worked on enterprise solutions supporting benefits
+                administration. Across these initiatives, I&apos;ve connected
+                business needs, customer experiences and technical capabilities
+                throughout the product development lifecycle.
               </p>
               <p className="pt-4">
                 My hands-on experience in software development, systems
